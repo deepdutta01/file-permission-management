@@ -175,7 +175,7 @@ sudo chmod 777 /company/shared
 Shared access is now limited to authorized users while preventing unrestricted system-wide access.
 
 ### Shared Directory Hardening 1
-![Shared directory hardening 1](screenshot/13-shared-group-creation.png)
+![Shared directory hardening 1](https://raw.githubusercontent.com/deepdutta01/file-permission-management/main/screenshots/13-shared-group-creation.png)
 
 ### Shared Directory Hardening 2
 ![Shared directory hardening 2](screenshots/14-shared-group-membership.png)
